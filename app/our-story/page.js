@@ -5,7 +5,7 @@ export const metadata = { title: "Our Story | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="our-story" data-title="Our Story | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="storefront" alt="" style={{"objectPosition": "center 62%"}} src="/images/storefront.jpg" width="1000" height="1000" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Our <span className="sc">Story</span></h1><p className="lead">The name JAC's comes from Jennifer And Chris: the heart behind it all.</p></div></header>
+      <header className="ph ph-img"><img data-img="storefront" alt="" style={{"objectPosition": "center 62%"}} src="/images/storefront.jpg" width="1000" height="1000" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Our <span className="sc">Story</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/about">About Us</a> / Our Story</p></div></div>
       <div className="sec"><div className="wrap split top">
         <div>
@@ -29,7 +29,7 @@ export default function Page() {
         <div className="framed left"><img className="photo r43" data-img="dinnerForTwoNew" alt="Two plated steak dinners on a candlelit table" style={{"objectPosition": "center 40%"}} src="/images/dinnerForTwoNew.jpg" width="530" height="693" decoding="async" /><div className="seal"><b>Since 2023</b><span>Serving Wisconsin</span></div></div>
         <div>
           <StorefrontIllu />
-          <h2>Growing with Our <span className="sc">Community</span></h2>
+          <h2>Growing with <span style={{ whiteSpace: 'nowrap' }}>Our <span className="sc">Community</span></span></h2>
           <p>JAC's Steakhouse in Tomah quickly became a dining destination. Its growing reputation for exceptional steaks and genuine Wisconsin hospitality inspired Jennifer and Chris to share the experience with a wider community, and in 2026 they opened JAC's Signature Steakhouse in downtown La Crosse.</p>
           <p>There's always a place for you at JAC's.</p>
           <div className="btn-row"><a className="btn" href="/locations">Visit Us</a><a className="btn outline" href="/chefs-table">The Chef's Table</a></div>

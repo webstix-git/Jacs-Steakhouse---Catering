@@ -3,7 +3,7 @@ export const metadata = { title: "Dining Menus | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="menus" data-title="Dining Menus | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="hero" alt="" style={{"objectPosition": "center 42%"}} src="/images/hero.jpg" width="1430" height="1100" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Dining <span className="sc">Menus</span></h1><p className="lead">Aged steaks, seafood, pasta and handcrafted drinks. Each location has its own menu.</p></div></header>
+      <header className="ph ph-img"><img data-img="hero" alt="" style={{"objectPosition": "center 42%"}} src="/images/hero.jpg" width="1430" height="1100" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Dining <span className="sc">Menus</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Dining Menus</p></div></div>
       <div className="sec"><div className="wrap">
         <div className="grid-3">

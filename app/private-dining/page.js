@@ -5,7 +5,7 @@ export const metadata = { title: "Private Dining Rooms | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="private-dining" data-title="Private Dining Rooms | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="lcEventRoom" alt="" style={{"objectPosition": "center 46%"}} src="/images/lcEventRoom.jpg" width="2048" height="1536" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Private <span className="sc">Dining</span> Rooms</h1><p className="lead">Make your next occasion a signature experience. Exclusive dining areas at both locations accommodate large parties.</p></div></header>
+      <header className="ph ph-img"><img data-img="lcEventRoom" alt="" style={{"objectPosition": "center 46%"}} src="/images/lcEventRoom.jpg" width="2048" height="1536" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Private <span className="sc">Dining</span> Rooms</h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Private Dining Rooms</p></div></div>
       <div className="sec bg-grey"><div className="wrap center">
         <DiningIllu />
@@ -37,7 +37,7 @@ export default function Page() {
           <div className="info"><h3>Length of Stay</h3><p className="muted">Reserve a private dining space for a few hours or for an entire day. Share your preferred date, start time and guest count when you call.</p></div>
           <div className="info"><h3>Menu</h3><p className="muted">Private events can draw from the dinner menus at each location. For groups of 20 or more away from the restaurant, full-service catering is also available.</p></div>
         </div>
-        <div className="btn-row"><a className="btn" href="tel:+16085190575">Call La Crosse</a><a className="btn outline" href="tel:+16083724136">Call Tomah</a><a className="btn outline" href="/catering">Catering Services</a></div>
+        <div className="btn-row"><a className="btn" href="tel:+16085190575">Call La Crosse</a><a className="btn" href="tel:+16083724136">Call Tomah</a><a className="btn outline" href="/catering">Catering Services</a></div>
       </div></div>
     </section>
   );

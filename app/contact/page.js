@@ -5,7 +5,7 @@ export const metadata = { title: "Contact Us | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="contact" data-title="Contact Us | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="signatureRoom" alt="" style={{"objectPosition": "center 48%"}} src="/images/signatureRoom.jpg" width="1600" height="900" decoding="async" /><div className="wrap"><h1 tabIndex="-1"><span className="sc">Contact</span> Us</h1><p className="lead">Questions, catering, private events or feedback? We'd love to hear from you.</p></div></header>
+      <header className="ph ph-img"><img data-img="signatureRoom" alt="" style={{"objectPosition": "center 48%"}} src="/images/signatureRoom.jpg" width="1600" height="900" decoding="async" /><div className="wrap"><h1 tabIndex="-1"><span className="sc">Contact</span> Us</h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Contact Us</p></div></div>
       <div className="sec"><div className="wrap split top c-split">
         <div className="form-box">

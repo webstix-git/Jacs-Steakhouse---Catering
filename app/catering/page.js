@@ -5,7 +5,7 @@ export const metadata = { title: "Catering Services | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="catering" data-title="Catering Services | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="tmCateringLine" alt="" style={{"objectPosition": "center 42%"}} src="/images/tmCateringLine.jpg" width="960" height="720" decoding="async" /><div className="wrap"><h1 tabIndex="-1"><span className="sc">Catering</span> Services</h1><p className="lead">Bring the JAC's experience to your next event.</p></div></header>
+      <header className="ph ph-img"><img data-img="tmCateringLine" alt="" style={{"objectPosition": "center 42%"}} src="/images/tmCateringLine.jpg" width="960" height="720" decoding="async" /><div className="wrap"><h1 tabIndex="-1"><span className="sc">Catering</span> Services</h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Catering Services</p></div></div>
       <div className="sec"><div className="wrap split">
         <div>
@@ -18,7 +18,7 @@ export default function Page() {
         </div>
         <div className="framed"><img className="photo r43" data-img="tmMeatCheeseBoard" alt="Catering board of meats, cheeses, grapes and rosemary" src="/images/tmMeatCheeseBoard.jpg" width="960" height="720" decoding="async" /><div className="seal"><b>Gather</b><span>At Your Event</span></div></div>
       </div></div>
-      <div className="sec bg-grey"><div className="wrap">
+      <div className="sec bg-grey how-catering"><div className="wrap">
         <div className="sec-head"><p className="eyebrow">How catering works</p><h2>From Inquiry to <span className="sc">Service</span></h2></div>
         <div className="grid-3">
           <div className="info"><PhoneIllu /><p className="eyebrow">01</p><h3>Call or Write</h3><p className="muted">Contact La Crosse or Tomah with the date, guest count, venue and the kind of gathering you are planning. A minimum of 20 guests and at least two weeks’ notice are required.</p></div>
@@ -40,9 +40,9 @@ export default function Page() {
         <p className="eyebrow">Call to inquire</p>
         <h2>Let's Talk About Your <span className="sc">Event</span></h2>
         <p className="lead">Contact us to discuss your event, menu options and catering needs. Email <a href="mailto:saharajensis1036@gmail.com">saharajensis1036@gmail.com</a>.</p>
-        <div className="grid-2" style={{"maxWidth": "760px", "margin": "24px auto 0"}}>
-          <div className="bar-col"><p className="eyebrow" style={{"marginBottom": ".3rem"}}>La Crosse</p><a className="big-phone" href="tel:+16085190575">608-519-0575</a></div>
-          <div className="bar-col"><p className="eyebrow" style={{"marginBottom": ".3rem"}}>Tomah</p><a className="big-phone" href="tel:+16083724136">608-372-4136</a></div>
+        <div className="grid-2 cta-phones">
+          <div className="bar-col"><p className="eyebrow" style={{"marginBottom": ".3rem"}}>La Crosse</p><a className="btn outline-light cta-phone" href="tel:+16085190575">608-519-0575</a></div>
+          <div className="bar-col"><p className="eyebrow" style={{"marginBottom": ".3rem"}}>Tomah</p><a className="btn outline-light cta-phone" href="tel:+16083724136">608-372-4136</a></div>
         </div>
       </div></div>
     </section>

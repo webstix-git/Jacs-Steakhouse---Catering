@@ -5,7 +5,7 @@ export const metadata = { title: "Tomah, WI | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="tomah" data-title="Tomah, WI | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="tomahStorefront" alt="" style={{"objectPosition": "center 42%"}} src="/images/tomahStorefront.jpg" width="585" height="510" decoding="async" /><div className="wrap"><h1 tabIndex="-1">JAC's Steakhouse · <span className="sc">Tomah</span></h1><p className="lead">Our original location, in the historic Carlton Restaurant & Lounge building in downtown Tomah.</p></div></header>
+      <header className="ph ph-img"><img data-img="tomahStorefront" alt="" style={{"objectPosition": "center 42%"}} src="/images/tomahStorefront.jpg" width="585" height="510" decoding="async" /><div className="wrap"><h1 tabIndex="-1">JAC's Steakhouse · <span className="sc">Tomah</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/locations">Locations</a> / Tomah, WI</p></div></div>
       <div className="sec"><div className="wrap split top">
         <div className="info" style={{"padding": "32px"}}>

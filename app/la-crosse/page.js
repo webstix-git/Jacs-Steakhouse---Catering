@@ -5,7 +5,7 @@ export const metadata = { title: "La Crosse, WI | JAC's Signature Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="la-crosse" data-title="La Crosse, WI | JAC's Signature Steakhouse">
-      <header className="ph ph-img"><img data-img="lcStorefront" alt="" style={{"objectPosition": "center 48%"}} src="/images/lcStorefront.jpg" width="1457" height="1457" decoding="async" /><div className="wrap"><h1 tabIndex="-1">JAC's <span className="sc">Signature</span> Steakhouse · La Crosse</h1><p className="lead">Our newest location, in the heart of downtown La Crosse.</p></div></header>
+      <header className="ph ph-img"><img data-img="lcStorefront" alt="" style={{"objectPosition": "center 48%"}} src="/images/lcStorefront.jpg" width="1457" height="1457" decoding="async" /><div className="wrap"><h1 tabIndex="-1">JAC's <span className="sc">Signature</span> Steakhouse · La&nbsp;Crosse</h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/locations">Locations</a> / La Crosse, WI</p></div></div>
       <div className="sec"><div className="wrap split top">
         <div className="info" style={{"padding": "32px"}}>

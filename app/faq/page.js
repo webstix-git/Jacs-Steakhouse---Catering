@@ -5,7 +5,7 @@ export const metadata = { title: "FAQ | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="faq" data-title="FAQ | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="signatureRoom" alt="" style={{"objectPosition": "center 48%"}} src="/images/signatureRoom.jpg" width="1600" height="900" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Frequently Asked <span className="sc">Questions</span></h1><p className="lead">Answers about visiting, hours, menus, payment, the restaurant, catering and private dining.</p></div></header>
+      <header className="ph ph-img"><img data-img="signatureRoom" alt="" style={{"objectPosition": "center 48%"}} src="/images/signatureRoom.jpg" width="1600" height="900" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Frequently Asked <span className="sc">Questions</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Resources / FAQ</p></div></div>
       <div className="sec"><div className="wrap faq" style={{"maxWidth": "900px"}}>
         <div id="faqList" dangerouslySetInnerHTML={{ __html: faqListHtml() }} />

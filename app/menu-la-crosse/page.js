@@ -5,7 +5,7 @@ export const metadata = { title: "La Crosse Menu | JAC's Signature Steakhouse" }
 export default function Page() {
   return (
     <section className="page" data-page="menu-la-crosse" data-title="La Crosse Menu | JAC's Signature Steakhouse">
-      <header className="ph ph-img"><img data-img="ribeyeSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/ribeyeSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">La Crosse <span className="sc">Menu</span></h1><p className="lead">JAC's Signature Steakhouse<br />200 Main St.<br />Ste 101<br />La Crosse, WI 54601</p>
+      <header className="ph ph-img"><img data-img="ribeyeSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/ribeyeSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">La Crosse <span className="sc">Menu</span></h1>
         <div className="btn-row"><a className="btn light" href="https://www.opentable.com/r/jacs-signature-steakhouse-la-crosse" target="_blank" rel="noopener">Reserve a Table – OpenTable</a><a className="btn outline-light" href="tel:+16085190575">Call 608-519-0575</a></div></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/menus">Dining Menus</a> / La Crosse Menu</p></div></div>
       <div className="sec"><div className="wrap">

@@ -3,7 +3,7 @@ export const metadata = { title: "AI Readiness Service Index | JAC's Steakhouse"
 export default function Page() {
   return (
     <section className="page" data-page="ai-readiness" data-title="AI Readiness Service Index | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="storefront" alt="" style={{"objectPosition": "center 62%"}} src="/images/storefront.jpg" width="1000" height="1000" decoding="async" /><div className="wrap"><h1 tabIndex="-1">AI Readiness Service <span className="sc">Index</span></h1><p className="lead">A plain, structured summary of what JAC's Steakhouse offers and how to reach us, for people, search engines and AI assistants.</p></div></header>
+      <header className="ph ph-img"><img data-img="storefront" alt="" style={{"objectPosition": "center 62%"}} src="/images/storefront.jpg" width="1000" height="1000" decoding="async" /><div className="wrap"><h1 tabIndex="-1">AI Readiness Service <span className="sc">Index</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / AI Readiness Service Index</p></div></div>
       <div className="sec"><div className="wrap">
         <div className="tbl-wrap"><table className="idx">

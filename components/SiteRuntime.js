@@ -459,6 +459,7 @@ export default function SiteRuntime() {
 
     var lb = document.getElementById('lightbox');
     var galleryGrid = document.getElementById('galleryGrid');
+    var dineGrid = document.getElementById('dineGrid');
     if (lb && galleryGrid) {
       var lbImg = document.getElementById('lbImg');
       var cur = 0;
@@ -498,6 +499,48 @@ export default function SiteRuntime() {
         lb.removeEventListener('click', onLbClick);
         lb.removeEventListener('keydown', onLbKey);
         lb.removeEventListener('close', onLbClose);
+        document.body.classList.remove('lb-open');
+      });
+    }
+
+    if (lb && dineGrid) {
+      var dineImg = document.getElementById('lbImg');
+      var dineBtns = Array.prototype.slice.call(dineGrid.querySelectorAll('button[data-dine]'));
+      var dineCur = 0;
+      function showDine(i) {
+        dineCur = (i + dineBtns.length) % dineBtns.length;
+        var im = dineBtns[dineCur].querySelector('img');
+        dineImg.src = im.currentSrc || im.src;
+        dineImg.alt = im.alt;
+      }
+      function onDineGrid(e) {
+        var b = e.target.closest('button[data-dine]');
+        if (!b) return;
+        showDine(+b.getAttribute('data-dine'));
+        document.body.classList.add('lb-open');
+        if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+      }
+      function onDineClose() { document.body.classList.remove('lb-open'); lb.close ? lb.close() : lb.removeAttribute('open'); }
+      function onDinePrev() { showDine(dineCur - 1); }
+      function onDineNext() { showDine(dineCur + 1); }
+      function onDineClick(e) { if (e.target === lb) onDineClose(); }
+      function onDineLbClose() { document.body.classList.remove('lb-open'); }
+      function onDineKey(e) { if (e.key === 'ArrowLeft') onDinePrev(); if (e.key === 'ArrowRight') onDineNext(); }
+      dineGrid.addEventListener('click', onDineGrid);
+      document.getElementById('lbClose').addEventListener('click', onDineClose);
+      document.getElementById('lbPrev').addEventListener('click', onDinePrev);
+      document.getElementById('lbNext').addEventListener('click', onDineNext);
+      lb.addEventListener('click', onDineClick);
+      lb.addEventListener('keydown', onDineKey);
+      lb.addEventListener('close', onDineLbClose);
+      cleanups.push(function () {
+        dineGrid.removeEventListener('click', onDineGrid);
+        var c = document.getElementById('lbClose'); if (c) c.removeEventListener('click', onDineClose);
+        var p = document.getElementById('lbPrev'); if (p) p.removeEventListener('click', onDinePrev);
+        var n = document.getElementById('lbNext'); if (n) n.removeEventListener('click', onDineNext);
+        lb.removeEventListener('click', onDineClick);
+        lb.removeEventListener('keydown', onDineKey);
+        lb.removeEventListener('close', onDineLbClose);
         document.body.classList.remove('lb-open');
       });
     }

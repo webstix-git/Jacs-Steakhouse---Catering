@@ -5,7 +5,7 @@ export const metadata = { title: "Catering Menu Packages | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="catering-packages" data-title="Catering Menu Packages | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="cateringSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/cateringSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Catering Menu <span className="sc">Packages</span></h1><p className="lead">Personalize the menu for your event. Call to inquire.</p></div></header>
+      <header className="ph ph-img"><img data-img="cateringSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/cateringSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Catering Menu <span className="sc">Packages</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/catering">Catering Services</a> / Catering Menu Packages</p></div></div>
       <div className="sec"><div className="wrap">
         <div className="split">

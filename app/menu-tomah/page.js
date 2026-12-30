@@ -5,7 +5,7 @@ export const metadata = { title: "Tomah Menu | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="menu-tomah" data-title="Tomah Menu | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="cateringSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/cateringSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Tomah <span className="sc">Menu</span></h1><p className="lead">JAC's Steakhouse<br />309 Superior Ave.<br />Tomah, WI 54660</p>
+      <header className="ph ph-img"><img data-img="cateringSteaks" alt="" style={{"objectPosition": "center 48%"}} src="/images/cateringSteaks.jpg" width="1024" height="787" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Tomah <span className="sc">Menu</span></h1>
         <div className="btn-row"><span><a className="btn outline-light" href="tel:+16083724136">Call for Reservations</a><span className="btn-note on-dark">For parties of 5 or more</span></span></div></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/menus">Dining Menus</a> / Tomah Menu</p></div></div>
       <div className="sec"><div className="wrap">
