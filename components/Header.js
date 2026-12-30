@@ -1,6 +1,6 @@
 export default function Header() {
   return (
-    <header className="site-header">
+    <header className="site-header" suppressHydrationWarning>
       <div className="wrap hdr">
         <a className="brand" href="/" aria-label="JAC's Steakhouse home"><b>JAC's</b><span>Steakhouse</span></a>
         <button className="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>

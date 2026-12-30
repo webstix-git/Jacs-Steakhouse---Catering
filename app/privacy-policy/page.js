@@ -3,7 +3,7 @@ export const metadata = { title: "Privacy Policy | JAC's Steakhouse" };
 export default function Page() {
   return (
     <section className="page" data-page="privacy-policy" data-title="Privacy Policy | JAC's Steakhouse">
-      <header className="ph ph-img"><img data-img="hero" alt="" style={{"objectPosition": "center 45%"}} src="/images/hero.jpg" width="1430" height="1100" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Privacy <span className="sc">Policy</span></h1></div></header>
+      <header className="ph ph-img"><img data-img="storefront" alt="" style={{"objectPosition": "center 62%"}} src="/images/storefront.jpg" width="1000" height="1000" decoding="async" /><div className="wrap"><h1 tabIndex="-1">Privacy <span className="sc">Policy</span></h1></div></header>
       <div className="crumb-bar"><div className="wrap"><p className="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / Privacy Policy</p></div></div>
       <div className="sec"><div className="wrap prose">
         <p><b>Effective date:</b> December 21, 2026</p>
