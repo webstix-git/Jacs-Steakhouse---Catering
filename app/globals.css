@@ -252,7 +252,7 @@ h1,h2,h3,p,.lead{text-wrap:pretty}
 .cta-img::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.48)}
 .cta-img h2,.cta-img .lead{text-shadow:0 1px 14px rgba(0,0,0,.55)}
 .cta-img>.wrap{position:relative;z-index:2}
-.quote blockquote{margin:0 0 1em;font:italic 400 1.05rem/1.55 var(--serif);color:var(--muted)}
+.quote blockquote{margin:0 0 1em;font:normal 400 1.05rem/1.55 var(--serif);color:var(--muted)}
 .quote cite{font-style:normal;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
 figure.quote{margin:0;display:flex;flex-direction:column}
 .q-stars{color:#FBBC04;font-size:1.05rem;letter-spacing:3px;line-height:1;margin-bottom:.9rem}
@@ -262,7 +262,7 @@ figure.quote{margin:0;display:flex;flex-direction:column}
 .quote figcaption{margin-top:auto;display:flex;flex-direction:column;gap:3px}
 .quote .q-src{font-size:1rem;color:var(--muted)}
 .quote .q-line{margin:0 0 .75rem}
-.quote .q-hl{background:var(--silver);color:var(--black);padding:.08em .28em;font:italic 600 1.02rem/1.45 var(--serif)}
+.quote .q-hl{background:var(--silver);color:var(--black);padding:.08em .28em;font:normal 600 1.02rem/1.45 var(--serif)}
 .rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:28px}
 .rev-head h2{margin:0}
 .rev-head .g-badges{margin-top:0}
